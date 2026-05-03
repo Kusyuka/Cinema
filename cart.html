@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basket — My Cinema</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-cart">
+    <header class="site-header">
+      <nav class="site-header__inner" aria-label="Головна навігація">
+        <a class="site-header__link" href="index.html">На головну</a>
+        <div class="site-header__actions">
+          <a class="site-header__link" href="#">My profile</a>
+          <a class="btn-basket" href="cart.html" aria-current="page">Basket (<span data-basket-count>0</span>)</a>
+        </div>
+      </nav>
+    </header>
+    <main class="cart-layout">
+      <header class="cart-head">
+        <h1>Basket</h1>
+        <p class="cart-head__meta"><span id="cart-item-count">0</span> items</p>
+      </header>
+      <div class="cart-columns" id="cart-root">
+        <section class="cart-items" aria-labelledby="cart-items-heading">
+          <h2 id="cart-items-heading" class="visually-hidden">Обрані квитки</h2>
+          <div id="cart-line-slot"></div>
+        </section>
+        <aside class="order-summary" aria-labelledby="summary-heading">
+          <h2 id="summary-heading">Order summary</h2>
+          <dl>
+            <div class="order-summary__row">
+              <dt>Subtotal</dt>
+              <dd id="sum-sub">$0.00</dd>
+            </div>
+            <div class="order-summary__row">
+              <dt>Shipping</dt>
+              <dd id="sum-ship">$0.00</dd>
+            </div>
+            <div class="order-summary__row">
+              <dt>Tax</dt>
+              <dd id="sum-tax">$0.00</dd>
+            </div>
+            <div class="order-summary__row order-summary__row--total">
+              <dt>Total</dt>
+              <dd id="sum-total">$0.00</dd>
+            </div>
+          </dl>
+          <button type="button" class="btn-cta" id="pay-btn">
+            Continue to payment
+            <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M5 12h14m-6-6l6 6-6 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>Навчальний проєкт — верстка за макетом Figma</p>
+    </footer>
+    <script src="js/cinema.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вибір місць — My Cinema</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-seats">
+    <header class="site-header">
+      <nav class="site-header__inner" aria-label="Головна навігація">
+        <a class="site-header__link" href="index.html">На головну</a>
+        <div class="site-header__actions">
+          <a class="site-header__link" href="#">My profile</a>
+          <a class="btn-basket" href="cart.html">Basket (<span data-basket-count>0</span>)</a>
+        </div>
+      </nav>
+    </header>
+    <main class="seat-page">
+      <section class="seat-panel" aria-labelledby="seats-title">
+        <h1 id="seats-title" class="visually-hidden">Вибір місць у залі</h1>
+        <p class="seat-panel__hint" aria-hidden="true">Екран</p>
+        <div id="seat-grid" class="seat-rows" role="group" aria-label="Місця 1–36"></div>
+        <a class="btn-cta" href="cart.html">
+          Continue to cart
+          <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M5 12h14m-6-6l6 6-6 6"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>Навчальний проєкт — верстка за макетом Figma</p>
+    </footer>
+    <script src="js/cinema.js" defer></script>
+  </body>
+</html>
